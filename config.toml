@@ -1,0 +1,29 @@
+[irc]
+host = "irc.libera.chat"
+port = 6667
+use_ssl = false
+nick = "BookBot"
+alt_nicks = ["BookBot_", "BookBot__"]
+sasl_user = ""
+sasl_pass = ""
+nickserv_pass = ""           # Used for IDENTIFY + GHOST/REGAIN (defaults to sasl_pass if empty)
+nickserv_method = "REGAIN"   # "REGAIN" (reclaims nick directly) or "GHOST" (disconnects ghost, then NICK)
+channel = "#rpg-books"
+trigger = "@bookbot"
+
+[fserve]
+share_dir = "./share"
+ad_interval = 900
+max_concurrent_sends = 3
+max_queue_per_user = 5
+passive_dcc = true
+dcc_port_start = 50000
+dcc_port_end = 50050
+
+[reconnect]
+base_delay = 5
+max_delay = 300
+ping_timeout = 180
+
+[admin]
+admins = ["Jefren", "*!*@204.13.62.149"]
